@@ -44,6 +44,9 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
+- 
+- [TTCalc](https://ttcalc.shop/) — Free, ad-free browser-based TikTok Shop US 2026 fee calculator covering referral fees, 24-tier FBT fulfillment and storage, returns, creator commissions, and break-even ROAS.
+
 
 ## Photography & Listing
 
