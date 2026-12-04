@@ -40,6 +40,7 @@ Tools for understanding what sells and at what price.
 
 - [eBay Product Research](https://www.ebay.com/sh/research) — eBay sold-price data going back 3 years (formerly Terapeak; free in Seller Hub).
 - [Worthpoint](https://worthpoint.com) — Price guide database for antiques, collectibles, and vintage items.
+- [ZalTrack](https://www.zaltrack.dev) — Zalando price tracker for its German, French, Italian, Spanish and UK stores: price history, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
