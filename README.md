@@ -44,6 +44,7 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
+- [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 7 more marketplaces, with a side-by-side fee table and CSV download.
 
 ## Photography & Listing
 
