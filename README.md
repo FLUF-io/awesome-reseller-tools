@@ -43,6 +43,7 @@ Tools for understanding what sells and at what price.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
+- [Resale IQ](https://resaleiq.dev) — Buy/watch/skip checks for Vinted (FR, DE, ES, IT, PT, UK), eBay and Depop listings with a typical resale price and a max buy price, plus fee, shipping and profit calculators for Vinted, eBay, Depop, Poshmark, Mercari and Etsy. Free tier of 10 checks a day.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
 
 ## Photography & Listing
