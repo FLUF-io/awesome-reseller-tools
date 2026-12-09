@@ -41,6 +41,7 @@ Tools for understanding what sells and at what price.
 - [eBay Product Research](https://www.ebay.com/sh/research) — eBay sold-price data going back 3 years (formerly Terapeak; free in Seller Hub).
 - [Worthpoint](https://worthpoint.com) — Price guide database for antiques, collectibles, and vintage items.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
+- [PriceBell](https://www.pricebell.dev) — Google Shopping price tracker in 33 countries: price history, the sellers of a product cheapest first, cross-country price comparison and price drop and target price alerts; free plan.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
