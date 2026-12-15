@@ -44,6 +44,7 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
+- [CompsAPI](https://compsapi.com) — Sold comps API for eBay (accepted Best Offer prices included), StockX, GOAT, TCGplayer, PSA, Poshmark, Mercari and more: sold prices, price stats and live listings as JSON, with a free tier and an MCP server for AI assistants.
 
 ## Photography & Listing
 
