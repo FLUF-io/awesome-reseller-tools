@@ -9,6 +9,7 @@ Whether you're flipping on Depop, listing on eBay, or scaling across Vinted and 
 - [Crosslisting & Inventory Management Tools](#crosslisting--inventory-management-tools)
 - [Shipping & Fulfilment](#shipping--fulfilment)
 - [Pricing & Market Research](#pricing--market-research)
+- [Fee Calculators & Profit](#fee-calculators--profit)
 - [Photography & Listing](#photography--listing)
 - [Accounting & Tax](#accounting--tax)
 - [Sourcing](#sourcing)
@@ -44,6 +45,12 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
+
+## Fee Calculators & Profit
+
+Tools for calculating marketplace fees and profit.
+
+- [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
 
 ## Photography & Listing
 
