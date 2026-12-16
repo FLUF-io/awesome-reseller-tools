@@ -44,6 +44,7 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale.
 
 ## Photography & Listing
 
