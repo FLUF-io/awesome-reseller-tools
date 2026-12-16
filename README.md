@@ -39,6 +39,7 @@ Tools for getting products to buyers efficiently.
 Tools for understanding what sells and at what price.
 
 - [eBay Product Research](https://www.ebay.com/sh/research) — eBay sold-price data going back 3 years (formerly Terapeak; free in Seller Hub).
+- [SoldFetch eBay Sold Price Checker](https://soldfetch.com/tools/ebay-sold-price-checker) — Compare displayed prices on sold eBay listings. Free with a daily search limit and no account required.
 - [Worthpoint](https://worthpoint.com) — Price guide database for antiques, collectibles, and vintage items.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
