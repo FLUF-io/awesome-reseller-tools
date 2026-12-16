@@ -44,6 +44,7 @@ Tools for understanding what sells and at what price.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [PriceBell](https://www.pricebell.dev) — Google Shopping price tracker in 33 countries: price history, the sellers of a product cheapest first, cross-country price comparison and price drop and target price alerts; free plan.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
+- [Waltrack](https://www.waltrack.dev) — Walmart price tracker: price history by item ID, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
 - [ResellCrunch](https://resellcrunch.com) — Free fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Whatnot and PayPal, plus a side-by-side marketplace fee comparison. No sign-up.
