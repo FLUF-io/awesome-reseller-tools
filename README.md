@@ -41,6 +41,7 @@ Tools for understanding what sells and at what price.
 - [eBay Product Research](https://www.ebay.com/sh/research) — eBay sold-price data going back 3 years (formerly Terapeak; free in Seller Hub).
 - [Asin](https://www.asin.dev) — Amazon price tracker: price history by ASIN, the current offers (who sells it and at what price), a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [Worthpoint](https://worthpoint.com) — Price guide database for antiques, collectibles, and vintage items.
+- [ZalTrack](https://www.zaltrack.dev) — Zalando price tracker for its German, French, Italian, Spanish and UK stores: price history, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [PriceBell](https://www.pricebell.dev) — Google Shopping price tracker in 33 countries: price history, the sellers of a product cheapest first, cross-country price comparison and price drop and target price alerts; free plan.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
