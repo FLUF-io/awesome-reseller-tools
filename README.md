@@ -33,6 +33,7 @@ Tools for getting products to buyers efficiently.
 - [Royal Mail Click & Drop](https://parcel.royalmail.com) — UK shipping label creation and tracking.
 - [Veeqo](https://veeqo.com) — Free shipping and inventory management (owned by Amazon).
 - [PrepCenter.com](https://prepcenter.com) — Directory of Amazon FBA prep centers with seller reviews, ratings, and map search.
+- [FBA Label Kit](https://shakbarlabs.com/tools/fba-label-kit/) — Free FNSKU, expiration-date and warning labels for Amazon FBA, printed from the browser with nothing uploaded; optional Pro plan.
 
 ## Pricing & Market Research
 
