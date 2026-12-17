@@ -70,6 +70,7 @@ Tools for keeping your resale finances in order.
 - [Xero](https://xero.com) — Cloud accounting for small businesses.
 - [FreeAgent](https://freeagent.com) — UK-focused accounting for freelancers and small businesses.
 - [TaxJar](https://taxjar.com) — US sales tax automation and filing.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) — Free calculator comparing published EU packaging EPR registration, authorised representative and eco-fee costs by country (Germany, France, Austria, Spain, Italy) for Amazon, eBay and Etsy sellers, with a register-vs-block view. No sign-up.
 
 ## Sourcing
 
