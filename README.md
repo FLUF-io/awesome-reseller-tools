@@ -47,6 +47,7 @@ Tools for understanding what sells and at what price.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [Waltrack](https://www.waltrack.dev) — Walmart price tracker: price history by item ID, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
+- [Resale IQ](https://resaleiq.dev) — Buy/watch/skip checks for Vinted (FR, DE, ES, IT, PT, UK), eBay and Depop listings with a typical resale price and a max buy price, plus fee, shipping and profit calculators for Vinted, eBay, Depop, Poshmark, Mercari and Etsy. Free tier of 10 checks a day.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
 - [ResellCrunch](https://resellcrunch.com) — Free fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Whatnot and PayPal, plus a side-by-side marketplace fee comparison. No sign-up.
 - [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 6 more marketplaces, with a side-by-side fee table and CSV download.
