@@ -70,6 +70,7 @@ Tools for creating better product photos and listings.
 - [Canva](https://canva.com) — Design tool for creating listing images, banners, and social posts.
 - [Google Lens](https://lens.google.com) — Identify products from photos for sourcing and pricing research.
 - [PixLasso](https://pixlasso.com) — Chrome and Edge extension that saves the images on a page in bulk, for example your own listing photos. Filters by size and type and converts WebP to JPG or PNG. Free tier, one-time $9.99 Pro.
+- [SnapShrink](https://snapshrink-tools.pages.dev) — Free browser-only image toolkit for seller photos: resize, compress and convert Etsy, Shopify, Amazon, eBay and Naver SmartStore product images to each marketplace's size (2000×2000, 1000×1000 and more) plus passport/ID photos and printable sheets. 216 free tools, no upload, no sign-up, no watermark.
 
 ## Accounting & Tax
 
