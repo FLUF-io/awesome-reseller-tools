@@ -51,6 +51,7 @@ Tools for understanding what sells and at what price.
 - [ResellCrunch](https://resellcrunch.com) — Free fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Whatnot and PayPal, plus a side-by-side marketplace fee comparison. No sign-up.
 - [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 6 more marketplaces, with a side-by-side fee table and CSV download.
 - [BrickTrack](https://www.bricktrack.dev) — LEGO set price tracker: price history by set number, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) — Free Etsy fee calculator showing every fee line by line — listing, transaction, payment processing and Offsite Ads — plus profit, margin and break-even price per sale. No sign-up.
 
 ## Photography & Listing
 
