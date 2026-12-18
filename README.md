@@ -50,6 +50,7 @@ Tools for understanding what sells and at what price.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
 - [ResellCrunch](https://resellcrunch.com) — Free fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Whatnot and PayPal, plus a side-by-side marketplace fee comparison. No sign-up.
+- [SellerFees.store](https://sellerfees.store/marketplace-fee-comparison/) — Free marketplace fee comparison plus 18 seller fee and profit calculators for eBay, Etsy, Poshmark, Depop and more; no sign-up. Disclosure: I own this site.
 - [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 6 more marketplaces, with a side-by-side fee table and CSV download.
 - [BrickTrack](https://www.bricktrack.dev) — LEGO set price tracker: price history by set number, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [Watchlog](https://www.watchlog.dev) — Watch price tracker by reference number: lowest asking price across current listings, price history, and price drop and target price alerts; free plan.
