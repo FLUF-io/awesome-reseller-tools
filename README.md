@@ -9,6 +9,7 @@ Whether you're flipping on Depop, listing on eBay, or scaling across Vinted and 
 - [Crosslisting & Inventory Management Tools](#crosslisting--inventory-management-tools)
 - [Shipping & Fulfilment](#shipping--fulfilment)
 - [Pricing & Market Research](#pricing--market-research)
+- [Fee Calculators & Profit](#fee-calculators--profit)
 - [Photography & Listing](#photography--listing)
 - [Accounting & Tax](#accounting--tax)
 - [Sourcing](#sourcing)
@@ -49,8 +50,16 @@ Tools for understanding what sells and at what price.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
 - [Aura](https://goaura.com) — Automated repricing for Amazon and Walmart sellers, with Maven AI strategies for Amazon, configurable price limits, and pricing activity logs.
 - [ResellCrunch](https://resellcrunch.com) — Free fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Whatnot and PayPal, plus a side-by-side marketplace fee comparison. No sign-up.
+- [SellerFees.store](https://sellerfees.store/marketplace-fee-comparison/) — Free marketplace fee comparison plus 18 seller fee and profit calculators for eBay, Etsy, Poshmark, Depop and more; no sign-up. Disclosure: I own this site.
 - [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 6 more marketplaces, with a side-by-side fee table and CSV download.
 - [BrickTrack](https://www.bricktrack.dev) — LEGO set price tracker: price history by set number, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
+- [Watchlog](https://www.watchlog.dev) — Watch price tracker by reference number: lowest asking price across current listings, price history, and price drop and target price alerts; free plan.
+
+## Fee Calculators & Profit
+
+Tools for calculating marketplace fees and profit.
+
+- [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
 
 ## Photography & Listing
 
@@ -61,6 +70,7 @@ Tools for creating better product photos and listings.
 - [Canva](https://canva.com) — Design tool for creating listing images, banners, and social posts.
 - [Google Lens](https://lens.google.com) — Identify products from photos for sourcing and pricing research.
 - [PixLasso](https://pixlasso.com) — Chrome and Edge extension that saves the images on a page in bulk, for example your own listing photos. Filters by size and type and converts WebP to JPG or PNG. Free tier, one-time $9.99 Pro.
+- [ProofSKU free UPC tools](https://proofsku.com/tools) — Free UPC/EAN check digit calculator, GTIN to UPC converter and Excel leading-zeros fixer for marketplace listings. No sign-up.
 - [Magic Hour AI Image Editor](https://magichour.ai/products/ai-image-editor) — Browser-based AI image editor for swapping product backgrounds, removing unwanted objects, and restyling listing photos with prompts; free to try without signing up.
 
 ## Accounting & Tax
