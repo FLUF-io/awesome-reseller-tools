@@ -34,7 +34,7 @@ Tools for getting products to buyers efficiently.
 - [Royal Mail Click & Drop](https://parcel.royalmail.com) — UK shipping label creation and tracking.
 - [Veeqo](https://veeqo.com) — Free shipping and inventory management (owned by Amazon).
 - [PrepCenter.com](https://prepcenter.com) — Directory of Amazon FBA prep centers with seller reviews, ratings, and map search.
-- [Shipping Fee Check](https://gist.github.com/laurent6150/5d97268ea6206b8c4bb50bbf6672182b) — Free USPS Ground Advantage rate chart by weight and zone, plus a downloadable offline calculator that shows whether your shipping fee covers postage, packing and the fuel surcharge. Uses proposed January 2027 Commercial base rates; no account needed.
+- [Shipping Fee Check](https://laurent6150.github.io/shipping-fee-check/) — Free USPS Ground Advantage rate chart by weight and zone, plus a browser calculator that shows whether your shipping fee covers postage, packing and the fuel surcharge. Uses proposed January 2027 Commercial base rates; no account needed.
 
 ## Pricing & Market Research
 
