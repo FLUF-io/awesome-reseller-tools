@@ -59,7 +59,7 @@ Tools for understanding what sells and at what price.
 
 Tools for calculating marketplace fees and profit.
 
-- [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
+- [PocketFee](https://pocketfee.cv/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
 
 ## Photography & Listing
 
