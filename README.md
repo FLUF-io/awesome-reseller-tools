@@ -45,6 +45,7 @@ Tools for understanding what sells and at what price.
 - [ZalTrack](https://www.zaltrack.dev) — Zalando price tracker for its German, French, Italian, Spanish and UK stores: price history, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [PriceCharting](https://pricecharting.com) — Video game, trading card, and collectible price tracking.
 - [PriceBell](https://www.pricebell.dev) — Google Shopping price tracker in 33 countries: price history, the sellers of a product cheapest first, cross-country price comparison and price drop and target price alerts; free plan.
+- [PriceInfo](https://priceinfo.eu/) — Check European retail offers by barcode or model number. Match pack sizes by GTIN and check offer dates before using asking prices as a resale benchmark.
 - [CamelCamelCamel](https://camelcamelcamel.com) — Amazon price history tracker.
 - [Waltrack](https://www.waltrack.dev) — Walmart price tracker: price history by item ID, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [SoldStack](https://soldstack.fly.dev) — Clean Poshmark sold comps API: median price, days to sell, net payout after fees and a buy/pass verdict.
