@@ -34,6 +34,7 @@ Tools for getting products to buyers efficiently.
 - [Royal Mail Click & Drop](https://parcel.royalmail.com) — UK shipping label creation and tracking.
 - [Veeqo](https://veeqo.com) — Free shipping and inventory management (owned by Amazon).
 - [PrepCenter.com](https://prepcenter.com) — Directory of Amazon FBA prep centers with seller reviews, ratings, and map search.
+- [LabelPDF](https://labelpdf.app/) — Free browser-local generator for 1:1 vector PDF 4x6 thermal shipping labels, Amazon FNSKU barcodes, Avery-compatible sheet labels, and CSV/Excel batch mailers. No sign-up.
 
 ## Pricing & Market Research
 
