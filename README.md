@@ -24,6 +24,8 @@ Tools that let you list products across multiple marketplaces from one place.
 
 - [Storminder](https://storminder.com/) — Storage unit inventory and profit tracking software for storage auction buyers and resellers. Track unit acquisition costs, inventory, sales, expenses, and profitability in one place. Includes AI Assitant inventory, listing, pricing, and item identification tools.
 
+- [ListHelm](https://listhelm.com) — Crosslisting and inventory software for resellers and warehouses. Names an item from a scan or photo, writes the listing with AI, publishes it to the marketplaces you connect and takes it down everywhere when it sells. Free plan for up to 100 listings.
+
 ## Shipping & Fulfilment
 
 Tools for getting products to buyers efficiently.
@@ -62,6 +64,8 @@ Tools for calculating marketplace fees and profit.
 - [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
+
+- [US reseller marketplace data](https://github.com/listhelm/us-reseller-marketplace-data) — Open CSV and JSON tables of seller fees, refund credits, chargeback fees and ad costs for US marketplaces, each row sourced and dated.
 
 ## Photography & Listing
 
