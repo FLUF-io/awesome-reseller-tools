@@ -62,6 +62,7 @@ Tools for calculating marketplace fees and profit.
 - [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
+- [SellerUnitMath](https://sellerunitmath.com) — Free Amazon FBA unit profit calculator for resellers who send stock to Amazon. Enter the fees from your own Seller Central report and get profit per unit, margin, ROI and break-even price. No sign-up. Disclosure: I own this site.
 
 ## Photography & Listing
 
