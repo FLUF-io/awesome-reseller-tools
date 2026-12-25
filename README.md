@@ -11,6 +11,7 @@ Whether you're flipping on Depop, listing on eBay, or scaling across Vinted and 
 - [Pricing & Market Research](#pricing--market-research)
 - [Fee Calculators & Profit](#fee-calculators--profit)
 - [Photography & Listing](#photography--listing)
+- [Buyer Messages](#buyer-messages)
 - [Accounting & Tax](#accounting--tax)
 - [Sourcing](#sourcing)
 - [Marketplaces](#marketplaces)
@@ -75,6 +76,12 @@ Tools for creating better product photos and listings.
 - [Google Lens](https://lens.google.com) — Identify products from photos for sourcing and pricing research.
 - [PixLasso](https://pixlasso.com) — Chrome and Edge extension that saves the images on a page in bulk, for example your own listing photos. Filters by size and type and converts WebP to JPG or PNG. Free tier, one-time $9.99 Pro.
 - [ProofSKU free UPC tools](https://proofsku.com/tools) — Free UPC/EAN check digit calculator, GTIN to UPC converter and Excel leading-zeros fixer for marketplace listings. No sign-up.
+
+## Buyer Messages
+
+Tools for answering buyers.
+
+- [Slashtype](https://apps.apple.com/app/id6850892977?ppid=d3a20306-abef-4e45-a8d9-3e748bd05317) — iPhone keyboard with your own saved replies: one tap writes the answer to "Is this still available?", a low offer or a question about measurements in the chat, and you press send. 10 replies free, one payment for more, no account. Also on [Google Play](https://play.google.com/store/apps/details?id=co.slashtype.android) for Android.
 
 ## Accounting & Tax
 
