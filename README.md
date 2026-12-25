@@ -54,6 +54,8 @@ Tools for understanding what sells and at what price.
 - [SellerMath](https://sellermath.org/) — Free fee and profit calculators for eBay, Poshmark, Mercari, Depop, Grailed, StockX, GOAT, Whatnot and 6 more marketplaces, with a side-by-side fee table and CSV download.
 - [BrickTrack](https://www.bricktrack.dev) — LEGO set price tracker: price history by set number, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [Watchlog](https://www.watchlog.dev) — Watch price tracker by reference number: lowest asking price across current listings, price history, and price drop and target price alerts; free plan.
+- [Cotton for eBay Sellers](https://www.heycotton.app/for/ebay-sellers) — Chrome extension for eBay sellers and resellers: pulls sold listings into a sortable spreadsheet, checks saved searches every morning, and drafts buyer replies for you to approve.
+
 
 ## Fee Calculators & Profit
 
