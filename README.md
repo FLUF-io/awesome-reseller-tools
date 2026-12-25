@@ -62,6 +62,7 @@ Tools for understanding what sells and at what price.
 Tools for calculating marketplace fees and profit.
 
 - [FeeFathom](https://tools.hamzi.store/) — Free fee calculators for 10 marketplaces (eBay, Etsy, Poshmark, Mercari, Whatnot, Depop, Grailed, Vinted, Facebook Marketplace, TikTok Shop) with US/UK/EU rates verified against official fee pages, plus profit, break-even and max-buy-price calculators, a cross-marketplace fee comparison, an embeddable widget and a free Excel profit template. No signup.
+- [DigiSkala Amazon Seller Profit Calculator India](https://digiskala.com/amazon-profit-calculator/) — Estimates net profit, margin and ROI across 10 Indian marketplaces including Amazon India and Flipkart, after marketplace fees and costs.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
 
