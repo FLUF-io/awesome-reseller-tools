@@ -75,6 +75,7 @@ Tools for creating better product photos and listings.
 - [Google Lens](https://lens.google.com) — Identify products from photos for sourcing and pricing research.
 - [PixLasso](https://pixlasso.com) — Chrome and Edge extension that saves the images on a page in bulk, for example your own listing photos. Filters by size and type and converts WebP to JPG or PNG. Free tier, one-time $9.99 Pro.
 - [ProofSKU free UPC tools](https://proofsku.com/tools) — Free UPC/EAN check digit calculator, GTIN to UPC converter and Excel leading-zeros fixer for marketplace listings. No sign-up.
+- [Magic Hour AI Image Editor](https://magichour.ai/products/ai-image-editor) — Browser-based AI image editor for swapping product backgrounds, removing unwanted objects, and restyling listing photos with prompts; free to try without signing up.
 
 ## Accounting & Tax
 
