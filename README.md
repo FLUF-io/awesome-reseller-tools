@@ -63,6 +63,8 @@ Tools for calculating marketplace fees and profit.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
 
+- [Toolora Kit](https://toolorakit.com/marketplace-fee-comparison/) — Free fee and profit calculators for eBay, Etsy, Amazon and TikTok Shop, plus a side-by-side fee comparison of 16 marketplaces including Poshmark and Mercari. Rates are checked against each marketplace's official fee page, with the check date shown. Runs in the browser, no sign-up.
+
 ## Photography & Listing
 
 Tools for creating better product photos and listings.
