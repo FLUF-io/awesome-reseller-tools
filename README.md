@@ -75,6 +75,7 @@ Tools for creating better product photos and listings.
 - [Google Lens](https://lens.google.com) — Identify products from photos for sourcing and pricing research.
 - [PixLasso](https://pixlasso.com) — Chrome and Edge extension that saves the images on a page in bulk, for example your own listing photos. Filters by size and type and converts WebP to JPG or PNG. Free tier, one-time $9.99 Pro.
 - [ProofSKU free UPC tools](https://proofsku.com/tools) — Free UPC/EAN check digit calculator, GTIN to UPC converter and Excel leading-zeros fixer for marketplace listings. No sign-up.
+- [LineSheetCraft](https://linesheetcraft.com/wholesale-order-form-and-line-sheet-generator) — Browser-local CSV-to-wholesale line sheet PDF and auto-SUM Excel buyer order form generator for Shopify and Etsy sellers. Free up to 20 SKUs, one-time $15 pass up to 1,000 SKUs.
 
 ## Accounting & Tax
 
