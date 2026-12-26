@@ -65,6 +65,8 @@ Tools for calculating marketplace fees and profit.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
 
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) — Free Stripe US fee calculator for sellers taking card payments outside a marketplace (own store, invoices, payment links): domestic/international/conversion rates, ACH cap, and reverse pricing to net an exact amount. No sign-up.
+
 ## Photography & Listing
 
 Tools for creating better product photos and listings.
