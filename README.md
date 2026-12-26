@@ -55,6 +55,7 @@ Tools for understanding what sells and at what price.
 - [BrickTrack](https://www.bricktrack.dev) — LEGO set price tracker: price history by set number, a scheduled watchlist and price drop, back in stock and target price alerts; free plan.
 - [Watchlog](https://www.watchlog.dev) — Watch price tracker by reference number: lowest asking price across current listings, price history, and price drop and target price alerts; free plan.
 - [Cotton for eBay Sellers](https://www.heycotton.app/for/ebay-sellers) — Chrome extension for eBay sellers and resellers: pulls sold listings into a sortable spreadsheet, checks saved searches every morning, and drafts buyer replies for you to approve.
+- [gear.casa](https://gear.casa/) - Free price check for used computer hardware on eBay (US): typical asking price by exact model and condition, for graphics cards, RAM, drives, laptops, servers, consoles and more. Asking prices, not sold prices; no sign-up. Its eBay links are affiliate links.
 
 
 ## Fee Calculators & Profit
