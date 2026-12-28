@@ -84,6 +84,7 @@ Tools for keeping your resale finances in order.
 - [Xero](https://xero.com) — Cloud accounting for small businesses.
 - [FreeAgent](https://freeagent.com) — UK-focused accounting for freelancers and small businesses.
 - [TaxJar](https://taxjar.com) — US sales tax automation and filing.
+- [InvoiceVan handyman billing tool](https://invoicevan.com/handyman-invoice-template) — Invoice on-site furniture assembly separately from the marketplace sale and record payments for that work.
 
 ## Sourcing
 
