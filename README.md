@@ -84,6 +84,7 @@ Tools for keeping your resale finances in order.
 - [Xero](https://xero.com) — Cloud accounting for small businesses.
 - [FreeAgent](https://freeagent.com) — UK-focused accounting for freelancers and small businesses.
 - [TaxJar](https://taxjar.com) — US sales tax automation and filing.
+- [TidyPayout](https://tidypayout.com) — Browser-based tool that turns Whatnot and Depop payout CSVs into balanced QuickBooks and Xero journal entries. Free samples; paid plans from $19/mo.
 
 ## Sourcing
 
