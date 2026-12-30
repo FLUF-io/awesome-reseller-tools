@@ -65,6 +65,8 @@ Tools for calculating marketplace fees and profit.
 
 - [EzResell](https://ezresell.com) — Free reseller fee and profit calculators for eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, with US/UK/CA/AU fee guides. No sign-up.
 
+- [Whatnot Fee Calculator](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/) — Free US Whatnot calculator for tiered commission, payment processing, giveaways, and live card break profit, with CSV export. Runs in the browser with no signup.
+
 ## Photography & Listing
 
 Tools for creating better product photos and listings.
