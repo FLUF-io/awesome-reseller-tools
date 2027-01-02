@@ -95,6 +95,7 @@ Tools and platforms for finding inventory to resell.
 - [Depop](https://depop.com) — Sometimes the best sourcing is buying underpriced items to relist.
 - [Crawlbench](https://crawlbench.com) — Facebook Marketplace monitoring with filters and email/Telegram alerts for sourcing inventory.
 - [VINTI](https://vintibot.com) — Vinted alerts for new listings matching your searches (app, push, Discord, Telegram), with optional one-click Auto-Buy; 26 Vinted countries.
+- [Dropify](https://dropify.cloud/) — Restock, drop, sell-out and price-change alerts from official artist and brand merch stores, in seconds by email, Discord, app or web push; free plan.
 
 ## Marketplaces
 
